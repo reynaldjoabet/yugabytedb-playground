@@ -74,7 +74,7 @@ lazy val root = (project in file("."))
       javaCore,
       javaClusterSharding,
       ehcache,
-      "org.postgresql"                    % "postgresql"               % "42.7.14",
+      "org.postgresql"                    % "postgresql"               % "42.7.15",
       "net.logstash.logback"              % "logstash-logback-encoder" % "9.0",
       "ch.qos.logback"                    % "logback-classic"          % "1.6.8",
       "org.codehaus.janino"               % "janino"                   % "3.1.12",
