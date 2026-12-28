@@ -150,7 +150,7 @@ lazy val root = (project in file("."))
       "tools.jackson.core"       % "jackson-core"                 % jackson3Version,
       "tools.jackson.core"       % "jackson-databind"             % jackson3Version,
       "tools.jackson.dataformat" % "jackson-dataformat-xml"       % jackson3Version,
-      "com.google.protobuf"      % "protobuf-java-util"           % "4.37.0",
+      "com.google.protobuf"      % "protobuf-java-util"           % "4.37.1",
       "io.kamon"                %% "kamon-bundle"                 % "2.8.1",
       "io.kamon"                %% "kamon-prometheus"             % "2.8.1",
       "org.unix4j"               % "unix4j-command"               % "0.6",
@@ -169,9 +169,9 @@ lazy val root = (project in file("."))
       "de.dentrassi.crypto"      % "pem-keystore"                 % "3.0.0",
       "org.playframework"       %% "play-ebean"                   % "9.0.0-M2",
       "jakarta.validation"       % "jakarta.validation-api"       % "3.1.1",
-      "qa.hedgehog"             %% "hedgehog-sbt"                 % "0.15.1" % Test,
+      "qa.hedgehog"             %% "hedgehog-sbt"                 % "0.16.0" % Test,
       // https://hedgehog.qa/
-      "qa.hedgehog" %% "hedgehog-core" % "0.15.1" % Test
+      "qa.hedgehog" %% "hedgehog-core" % "0.16.0" % Test
     )
   )
 
